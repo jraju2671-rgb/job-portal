@@ -1,0 +1,97 @@
+.app {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background-color: #2596be;
+  padding: 20px;
+  width: 270px;
+  box-sizing: border-box;
+}
+
+/* container class is no longer used for layout; keep if needed for inner structure */
+.container {
+  /* reserved for optional inner sidebar layout */
+}
+.title{
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+  margin-left: 60px;
+  margin-top: -45px;
+  font-family: Arial, sans-serif;
+}
+.logo{
+  width: 70px;
+  height: 60px;
+  margin-left: -20px;
+  margin-top: -10px;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 30px;
+  width: 100%;
+}
+.dashboard{
+  display: block;
+  justify-content: center;
+  align-items: center;
+  height: 20px;
+  color: rgb(255, 255, 255);
+  padding: 20px;
+  width: 260px;
+  margin-left: -10px;
+  background-color: #2596be;
+  border-radius: 5px;
+  border: none;
+  transition: transform 0.1s ease-in-out;
+  font-size: 20px;
+  margin-bottom: 10px;
+
+}
+.dashboard:hover{
+  background-color: #0b2b37;
+  color: white;
+  cursor: pointer;
+}
+.dashboard:active{
+ transform: scale(0.95);
+}
+.link{
+  text-decoration: none;
+}
+
+.page-container {
+  flex: 1;
+  background-color: #ffffff;
+  padding: 20px;
+  overflow-y: auto;
+}
+.login {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 10px 20px;
+  background-color: #2596be;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.login:hover {
+  background-color: #0e4154;
+}
+.login:active {
+  transform: scale(0.95);
+}
